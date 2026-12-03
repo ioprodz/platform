@@ -32,11 +32,11 @@ var categories = []Category{
 var catalog = []Service{
 	{
 		ProjectId:   "395367342827110403",
-		Name:        "Webmail",
-		Url:         "https://webmail.ioprodz.com",
-		Description: "Read and send your @ioprodz.com mail.",
+		Name:        "xDriven chat",
+		Url:         "https://chat.ioprodz.com",
+		Description: "Your @ioprodz.com mail, as chats.",
 		Category:    "productivity",
-		Icon:        "/static/img/portal/webmail.svg",
+		Icon:        "/static/img/portal/chat.svg",
 		Color:       "#3D6AAE",
 	},
 	{
