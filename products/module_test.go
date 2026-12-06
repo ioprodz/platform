@@ -168,18 +168,12 @@ func TestProductsListDoctoCabInEachLanguage(t *testing.T) {
 	}
 }
 
-func TestProductsListMonaraInEachLanguage(t *testing.T) {
+// Monara is off the Products page (owner, 2026-12-07, #2492).
+func TestProductsListHasNoMonara(t *testing.T) {
 	router := setup(t)
-	for path, want := range map[string]string{
-		"/products":    "An AI cofounder for founders:",
-		"/fr/products": "Un cofondateur IA pour les fondateurs :",
-		"/ar/products": "شريك مؤسس بالذكاء الاصطناعي لروّاد الأعمال:",
-	} {
-		body := get(t, router, path)
-		for _, s := range []string{want, "Monara", `href="https://monara.ioprodz.com"`} {
-			if !strings.Contains(body, s) {
-				t.Errorf("%s: expected %q", path, s)
-			}
+	for _, path := range []string{"/products", "/fr/products", "/ar/products"} {
+		if body := get(t, router, path); strings.Contains(body, "monara") || strings.Contains(body, "Monara") {
+			t.Errorf("%s: Monara is still listed", path)
 		}
 	}
 }
