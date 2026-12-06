@@ -20,6 +20,11 @@
     <div class="grid md:grid-cols-2 gap-4">
       {{ range $i, $e := .Entries }}
       <article class="rounded-2xl border {{ if and (eq $page "products") (eq $i 0) }}border-accent/60 md:col-span-2{{ else }}border-border{{ end }} bg-surface/50 p-8" data-entry="{{ $e.Key }}">
+        {{ if and (eq $page "products") $e.URL }}
+        <a href="{{ $e.URL }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" class="block mb-6 overflow-hidden rounded-xl border border-border bg-bg">
+          <img src="/static/img/products/{{ $e.Key }}.webp" alt="" width="1280" height="800" loading="{{ if eq $i 0 }}eager{{ else }}lazy{{ end }}" class="block w-full {{ if eq $i 0 }}aspect-[16/10] md:aspect-[32/11]{{ else }}aspect-[16/10]{{ end }} object-cover object-top">
+        </a>
+        {{ end }}
         <div class="flex items-center gap-3 mb-4">
           <h2 class="text-2xl font-semibold text-text tracking-tight">{{ $e.Name }}</h2>
           {{ if $e.Tag }}<span class="rounded-full border border-border px-2.5 py-0.5 font-mono text-[11px] uppercase tracking-[0.14em] text-accent">{{ t $e.Tag }}</span>{{ end }}

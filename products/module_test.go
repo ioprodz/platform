@@ -184,6 +184,60 @@ func TestProductsListMonaraInEachLanguage(t *testing.T) {
 	}
 }
 
+func TestProductsListGrowthLabInEachLanguage(t *testing.T) {
+	router := setup(t)
+	for path, want := range map[string]string{
+		"/products":    "Growth and go-to-market research:",
+		"/fr/products": "La recherche growth et go-to-market :",
+		"/ar/products": "أبحاث النمو والدخول إلى السوق:",
+	} {
+		body := get(t, router, path)
+		for _, s := range []string{want, "GrowthLab", `href="https://growthlab.ioprodz.com"`} {
+			if !strings.Contains(body, s) {
+				t.Errorf("%s: expected %q", path, s)
+			}
+		}
+	}
+}
+
+func TestProductsListFootprintInEachLanguage(t *testing.T) {
+	router := setup(t)
+	for path, want := range map[string]string{
+		"/products":    "Domain intelligence:",
+		"/fr/products": "il rapporte le site, ses technologies,",
+		"/ar/products": "كل ما يُظهره الويب عن نطاق ما:",
+	} {
+		body := get(t, router, path)
+		for _, s := range []string{want, "Footprint", `href="https://footprint.ioprodz.com"`} {
+			if !strings.Contains(body, s) {
+				t.Errorf("%s: expected %q", path, s)
+			}
+		}
+	}
+}
+
+// Each product with a link shows its landing page's screenshot (claudeshell tools/site-shots/products.cjs); the
+// Lab shows none.
+func TestEachLinkedProductShowsItsScreenshot(t *testing.T) {
+	router := setup(t)
+	body := get(t, router, "/products")
+	for _, e := range Products {
+		if e.URL == "" {
+			continue
+		}
+		src := "/static/img/products/" + e.Key + ".webp"
+		if !strings.Contains(body, `src="`+src+`"`) {
+			t.Errorf("/products: no screenshot for %s", e.Key)
+		}
+		if _, err := os.Stat(strings.TrimPrefix(src, "/")); err != nil {
+			t.Errorf("%s: %v", e.Key, err)
+		}
+	}
+	if lab := get(t, router, "/lab"); strings.Contains(lab, "/static/img/products/") {
+		t.Error("/lab shows a product screenshot")
+	}
+}
+
 func TestLabListsOnlyDemosAndLabInEachLanguage(t *testing.T) {
 	router := setup(t)
 	for _, path := range []string{"/lab", "/fr/lab", "/ar/lab"} {

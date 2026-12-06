@@ -55,6 +55,14 @@
       "body": "Un cofondateur IA pour les fondateurs : travaillez vos clients, votre offre, vos prix et votre mise sur le marché avec un assistant qui connaît votre activité, et gardez vos décisions au même endroit. Sur invitation pour l'instant. Il est construit et tourne sur xdriven, notre usine logicielle.",
       "link": "monara.ioprodz.com"
     },
+    "growthlab": {
+      "body": "La recherche growth et go-to-market : votre entreprise et vos concurrents côte à côte, du produit et des prix au positionnement et au message, chaque affirmation reliée à une source datée. Dans l'app ou depuis votre IA. Sur invitation pour l'instant. GrowthLab est construit et tourne sur xdriven, notre usine logicielle.",
+      "link": "growthlab.ioprodz.com"
+    },
+    "footprint": {
+      "body": "Tout ce que le web montre d'un domaine : donnez-lui un domaine, il rapporte le site, ses technologies, son référencement et sa vitesse, le DNS et la messagerie, l'enregistrement et les certificats, chaque fait avec l'endroit où il a été vu, et le sert par une API à nos autres produits. En interne pour l'instant. Footprint est construit et tourne sur xdriven, notre usine logicielle.",
+      "link": "footprint.ioprodz.com"
+    },
     "specjest": {
       "body": "Un outil en ligne de commande qui transforme les fichiers Gherkin .feature en squelettes de tests Jest, et inversement, pour que spécifications et tests restent alignés.",
       "link": "github.com/ioprodz/specjest"

@@ -48,6 +48,8 @@ Software we build and run ourselves, live in production ([Products](/products)).
 - [Bledimmo](https://bled.immo): The Algerian real-estate network: real market prices by wilaya and commune, a practical guide, and tools to take a purchase, sale or rental from start to finish with verified professionals. It is built and runs on xdriven, our software factory.
 - [DoctoCab](https://doctocab.ioprodz.com): Patient management for medical practices: patient records, appointments and visits, prescriptions and reports, invoices and statistics, in French, English or Arabic. It is built and runs on xdriven, our software factory.
 - [Monara](https://monara.ioprodz.com): An AI cofounder for founders: work through your customers, offer, pricing and go-to-market with an assistant that knows your business, and keep your decisions in one place. Invite-only for now. It is built and runs on xdriven, our software factory.
+- [GrowthLab](https://growthlab.ioprodz.com): Growth and go-to-market research: your company and your competitors side by side, from product and pricing to positioning and messaging, with every claim tied to a dated source. Work in the app or from your AI. Invite-only for now. It is built and runs on xdriven, our software factory.
+- [Footprint](https://footprint.ioprodz.com): Domain intelligence: give it a domain and get back what the web shows about it (the site, its technologies, SEO and speed, DNS and mail, registration and certificates), each fact with where it was seen, served by an API to our other products. In-house for now. It is built and runs on xdriven, our software factory.
 
 ## Demos and lab
 

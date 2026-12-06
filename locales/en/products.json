@@ -55,6 +55,14 @@
       "body": "An AI cofounder for founders: work through your customers, offer, pricing and go-to-market with an assistant that knows your business, and keep your decisions in one place. Invite-only for now. It is built and runs on xdriven, our software factory.",
       "link": "monara.ioprodz.com"
     },
+    "growthlab": {
+      "body": "Growth and go-to-market research: your company and your competitors side by side, from product and pricing to positioning and messaging, with every claim tied to a dated source. Work in the app or from your AI. Invite-only for now. It is built and runs on xdriven, our software factory.",
+      "link": "growthlab.ioprodz.com"
+    },
+    "footprint": {
+      "body": "Domain intelligence: give it a domain and get back what the web shows about it (the site, its technologies, SEO and speed, DNS and mail, registration and certificates), each fact with where it was seen, served by an API to our other products. In-house for now. It is built and runs on xdriven, our software factory.",
+      "link": "footprint.ioprodz.com"
+    },
     "specjest": {
       "body": "A command-line tool that turns Gherkin .feature files into Jest test skeletons, and back, so specs and tests stay in step.",
       "link": "github.com/ioprodz/specjest"
