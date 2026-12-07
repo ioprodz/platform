@@ -63,6 +63,7 @@ func landingPage(w http.ResponseWriter, r *http.Request, user goth.User) string 
 			return next.Value
 		}
 	}
+	// Redirects to the deploy app's launch pad (portal.LaunchPadUrl).
 	return "/portal"
 }
 
@@ -85,8 +86,9 @@ func keepIoprodzToken(w http.ResponseWriter, r *http.Request, user goth.User) {
 }
 
 // projectIds lists the Zitadel projects an ioprodz account holds a role in.
-// Other providers have none. On error the portal shows no services rather
-// than failing the login.
+// Other providers have none. On error the session has none rather than
+// failing the login. Nothing reads them since the portal's list moved to the
+// deploy app's launch pad (portal.LaunchPadUrl).
 func projectIds(user goth.User) []string {
 	if user.Provider != "ioprodz" {
 		return nil

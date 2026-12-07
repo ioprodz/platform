@@ -6,6 +6,7 @@ import (
 	auth_models "ioprodz/auth/_models"
 	"ioprodz/common/policies"
 	"net/http"
+	"slices"
 	"strings"
 )
 
@@ -28,6 +29,14 @@ var public Paths = Paths{
 	"/sitemap.xml",
 	"/llms.txt",
 	"/static",
+}
+
+// Public as they are, not as a prefix: /portal redirects to the deploy app's
+// launch pad, which signs people in itself; /portalanything is no such page.
+var publicExact = []string{"/portal"}
+
+func publicPath(path string) bool {
+	return public.matchPath(path) || slices.Contains(publicExact, path)
 }
 
 var authCallback Paths = Paths{
@@ -73,7 +82,7 @@ func CreateRequestAuthorization(sessionRepo auth_models.SessionRepository) func(
 				ProjectIds: session.ProjectIds,
 			})
 			autnenticated := sessionError == nil
-			isPublic := public.matchPath(r.URL.Path)
+			isPublic := publicPath(r.URL.Path)
 
 			if !autnenticated && !isPublic {
 				auth_infra.ClearAuthCookie(w, r)
