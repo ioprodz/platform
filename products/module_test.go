@@ -120,18 +120,12 @@ func TestProductsListMissionFitInEachLanguage(t *testing.T) {
 	}
 }
 
-func TestProductsListPolyseeInEachLanguage(t *testing.T) {
+// Polysee was retired in 2026-12 (polysee.dev expired): no card, no footer link.
+func TestProductsPageHasNoRetiredPolysee(t *testing.T) {
 	router := setup(t)
-	for path, want := range map[string]string{
-		"/products":    "One workspace for software delivery:",
-		"/fr/products": "Un espace de travail unique pour la livraison logicielle :",
-		"/ar/products": "مساحة عمل واحدة لتسليم البرمجيات:",
-	} {
-		body := get(t, router, path)
-		for _, s := range []string{want, "Polysee", `href="https://polysee.dev"`} {
-			if !strings.Contains(body, s) {
-				t.Errorf("%s: expected %q", path, s)
-			}
+	for _, path := range []string{"/products", "/fr/products", "/ar/products"} {
+		if body := strings.ToLower(get(t, router, path)); strings.Contains(body, "polysee") {
+			t.Errorf("%s: still mentions Polysee", path)
 		}
 	}
 }

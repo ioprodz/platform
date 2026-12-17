@@ -26,7 +26,6 @@ var Products = []Entry{
 	{Key: "chat", Name: "xDriven chat", URL: "https://chat.ioprodz.com"},
 	{Key: "muzio", Name: "Muzio", URL: "https://muzio.ioprodz.com"},
 	{Key: "missionfit", Name: "MissionFit", URL: "https://missionfit.app"},
-	{Key: "polysee", Name: "Polysee", URL: "https://polysee.dev"},
 	{Key: "bledimmo", Name: "Bledimmo", URL: "https://bled.immo"},
 	{Key: "doctocab", Name: "DoctoCab", URL: "https://doctocab.ioprodz.com"},
 	{Key: "growthlab", Name: "GrowthLab", URL: "https://growthlab.ioprodz.com"},

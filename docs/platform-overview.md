@@ -1,6 +1,6 @@
-# Polysee Platform: Three Pillars of AI-Augmented Software
+# The Platform: Three Pillars of AI-Augmented Software
 
-Modern software teams need more than isolated tools. They need an integrated platform where **intelligence**, **communication**, and **knowledge** work together seamlessly. Polysee delivers this through three production-grade components that can be embedded into any product.
+Modern software teams need more than isolated tools. They need an integrated platform where **intelligence**, **communication**, and **knowledge** work together seamlessly. We deliver this through three production-grade components that can be embedded into any product.
 
 ---
 
@@ -121,7 +121,7 @@ User asks a question in Chat
           --> User can act on interactive elements inline
 ```
 
-This closed loop -- **communicate, search, reason, act** -- is the foundation of every AI-augmented product. Polysee provides it as a unified, production-ready platform.
+This closed loop -- **communicate, search, reason, act** -- is the foundation of every AI-augmented product. We provide it as a unified, production-ready platform.
 
 ---
 

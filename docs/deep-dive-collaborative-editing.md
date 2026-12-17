@@ -4,7 +4,7 @@
 
 A collaborative editor lets multiple people -- and AI agents -- edit the same document at the same time, with changes appearing instantly for everyone. No "save and refresh." No "your version vs. my version." No merge conflicts.
 
-This is the same technology behind Google Docs, Notion, and Figma. Polysee provides it as an embeddable component that any product can use.
+This is the same technology behind Google Docs, Notion, and Figma. We provide it as an embeddable component that any product can use.
 
 ---
 
@@ -46,7 +46,7 @@ When two people edit the same paragraph simultaneously, whose edit "wins"? Tradi
 
 ### The Solution: CRDTs
 
-Polysee uses **Yjs**, a CRDT (Conflict-free Replicated Data Type) library. Here's how it works in plain terms:
+Our editor uses **Yjs**, a CRDT (Conflict-free Replicated Data Type) library. Here's how it works in plain terms:
 
 1. Each user's editor maintains a local copy of the document
 2. Every keystroke generates an **operation** (insert character at position X, delete character at position Y)

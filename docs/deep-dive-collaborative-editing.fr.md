@@ -4,7 +4,7 @@
 
 Un éditeur collaboratif permet à plusieurs personnes -- et à des agents IA -- de modifier le même document en même temps, chaque modification apparaissant instantanément pour tous. Plus de « enregistrer et actualiser ». Plus de « ta version contre ma version ». Plus de conflits de fusion.
 
-C'est la technologie qui fait tourner Google Docs, Notion et Figma. Polysee la propose sous la forme d'un composant intégrable que n'importe quel produit peut utiliser.
+C'est la technologie qui fait tourner Google Docs, Notion et Figma. Nous la proposons sous la forme d'un composant intégrable que n'importe quel produit peut utiliser.
 
 ---
 
@@ -46,7 +46,7 @@ Quand deux personnes modifient le même paragraphe au même moment, laquelle des
 
 ### La solution : les CRDT
 
-Polysee s'appuie sur **Yjs**, une bibliothèque CRDT (Conflict-free Replicated Data Type, type de données répliqué sans conflit). Voici son fonctionnement, en termes simples :
+Notre éditeur s'appuie sur **Yjs**, une bibliothèque CRDT (Conflict-free Replicated Data Type, type de données répliqué sans conflit). Voici son fonctionnement, en termes simples :
 
 1. L'éditeur de chaque utilisateur conserve une copie locale du document
 2. Chaque frappe génère une **opération** (insérer un caractère à la position X, supprimer un caractère à la position Y)
